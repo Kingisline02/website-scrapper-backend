@@ -1,0 +1,1 @@
+{"version":3,"file":"Auth.d.ts","sourceRoot":"","sources":["../../src/interfaces/Auth.ts"],"names":[],"mappings":"AACA,OAAO,KAAI,EAAE,UAAU,EAAE,MAAM,cAAc,CAAC;AAE9C,MAAM,WAAW,aAAc,SAAQ,UAAU;IAC/C,MAAM,EAAE,MAAM,CAAC;IACf,KAAK,EAAE,MAAM,CAAC;CAEf"}
